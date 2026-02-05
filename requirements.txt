@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-multipart
+nltk
+PyPDF2
+pandas
+scikit-learn
+sentence-transformers
+torch
